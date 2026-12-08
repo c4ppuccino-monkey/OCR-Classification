@@ -1,0 +1,23 @@
+{
+  "ollama_model": "qwen2.5:7b",
+  "categories": {
+    "Academic transcript": "Lists courses, grades, credit hours, or academic results issued by an educational institution.",
+    "Graduation certificate": "Certifies that an institution awarded a degree or qualification.",
+    "Enrollment letter": "Confirms current enrollment at an educational institution.",
+    "Bank transfer confirmation": "Confirms that funds were transferred and commonly lists a recipient and reference number.",
+    "Invoice": "Itemizes charges for goods or services.",
+    "Fee receipt": "Confirms payment of an institutional or service fee.",
+    "Parking violation": "Issues a parking fine or requests payment for a violation.",
+    "Parking receipt": "Confirms payment for parking or a parking fine.",
+    "Prescription": "A clinician's order to dispense medication.",
+    "Tax document": "An official tax return, assessment, or notice.",
+    "Book": "A publication identified as a book, often with chapters and an author.",
+    "Magazine": "A periodical publication presented as an issue.",
+    "Event ticket": "Grants admission to a named event."
+  },
+  "overlap_rules": [
+    "A transfer confirmation stays a transfer confirmation even if the recipient is a hospital or university.",
+    "A violation reference can appear on a parking receipt. Proof that the payment was made takes precedence over the reference.",
+    "A tax invoice is an Invoice under these categories."
+  ]
+}

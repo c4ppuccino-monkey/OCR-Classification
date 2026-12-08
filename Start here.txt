@@ -1,0 +1,22 @@
+ORC Classification for Windows x64
+
+1. Extract the full ZIP to a folder where you can write files.
+2. Install Ollama for Windows and open it from the Start menu.
+   https://ollama.com/download/windows
+3. While online, double-click Prepare Models.cmd. Wait until it says the
+   models are ready. Qwen is about 4.7 GB and is reused if already in Ollama.
+4. Double-click Start Classifier.cmd. Choose one of the two modes and select
+   a PDF or image. You can disconnect from the internet after setup.
+
+General suggestion returns a document type in the model's own words.
+Choose from my categories uses the labels in the editable list.
+
+The ZIP includes Python and the Windows OCR libraries. Keep the extracted
+folder together. You can repeat Prepare Models.cmd if a download was interrupted.
+Use an approved sample document for your trial.
+If setup reports a missing DLL while loading ONNX Runtime, install the
+Microsoft Visual C++ Redistributable (x64) and retry.
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+Source repository
+https://github.com/c4ppuccino-monkey/ORC-Classification
